@@ -15,10 +15,9 @@ $ npm run dev
 
 Estructura de carpetas:
 
-frontend/
+frontend:
 
  └─ src/
-
     ├─ Pages/
 
     │   ├─ UserPortero/
