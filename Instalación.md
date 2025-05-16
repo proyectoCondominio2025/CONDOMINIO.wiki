@@ -1,7 +1,7 @@
 Clonado del repo:
 $ git clone git@github.com:<tu‑usuario>/condominio.git
 
-$ git clone https://github.com/<tu‑usuario>/condominio.git
+$ git clone https://github.com/<tu-usuario>/CONDOMINIO.git
 
 $ cd condominio
 
